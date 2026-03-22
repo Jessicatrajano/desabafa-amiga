@@ -2,7 +2,7 @@
 let botao = document.querySelector(".botao-gerar")
 let caixaTexto = document.querySelector(".caixa-texto")
 let resposta = document.querySelector(".resposta")
-const apiKey = process.env.NEXT_PUBLIC_GROQ_API_KEY;
+let chave = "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"
 let endereco = "https://api.groq.com/openai/v1/chat/completions"
 
 
